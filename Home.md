@@ -2,3 +2,8 @@
 [Clover.com](https://clover.com)
 
 An API to access Clover payment devices from .NET Point of Sale applications.
+
+
+Articles
+--------
+[Virtual Machines and the Clover Connector SDK](https://github.com/clover/remote-pay-windows/wiki/)
