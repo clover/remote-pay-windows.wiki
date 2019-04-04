@@ -64,7 +64,7 @@ Other installer frameworks (such as InstallShield or NSIS) have similar capabili
 
 The Clover SDK can be used to perform the event log source setup if wrapped in a configuration toll. This configuration application can be written to your specifications.
 
-Microsoft has several APIs for creating event sources. As an example, from a .NET C# application, you may call [EventLog.CreateEventSource](https://docs.microsoft.com/en-us/dotnet/api/system.diagnostics.eventlog.createeventsource) from a custom configuration utility.
+Microsoft has several APIs for creating event sources. As an example, from a .NET C# application, you may call [EventLog.CreateEventSource](https://docs.microsoft.com/en-us/dotnet/api/system.diagnostics.eventlog.createeventsource) from a custom configuration utility run with administrator credentials.
 
 ```cs
 if(!EventLog.SourceExists("_TransportEventLog"))
