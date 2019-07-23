@@ -4,7 +4,7 @@
   * [Identifying a Timeout](#identifying-a-timeout)
   * [Close the Timed Out Screen](#close-the-timed-out-screen)
 * [POS / Device Desync](#pos--device-desync)
-  * [Retrieve the Device Status](#retrieve-device-status)
+  * [Retrieve the Device Status](#retrieve-the-device-status)
   * [Resend the Last Message](#resend-the-last-message)
 * [Reset the Device](#reset-the-device)
 ---------------------
@@ -102,7 +102,7 @@ connector.RetrieveDeviceStatus(new RetrieveDeviceStatusRequest {
 
 The `listener.OnConfirmPaymentRequest` method will be called allowing the POS application to either invoke `connector.AcceptPayment` or `connector.RejectPayment`.
 
-## Resetting the Device
+## Reset the Device
 
 Use `connector.ResetDevice` to reset the device.
 
