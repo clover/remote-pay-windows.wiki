@@ -63,7 +63,7 @@ connector.InvokeInputOption(new InputOption {
 
 > **Scenario:**<br/>
 > `connector.Sale(SaleRequest)` was called for a sale that requires payment confirmation.<br/>
-> :warning: The POS application is interrupted/restarted without accepting/rejecting the payment.<br/>
+> :warning: The POS application is interrupted or restarts without accepting or rejecting the payment.<br/>
 > :clock4: The device waits for either `connector.AcceptPayment(Payment)` or `connector.RejectPayment(Payment)` to be called.
 
 ### Retrieve the Device Status
