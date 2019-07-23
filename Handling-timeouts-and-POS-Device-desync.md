@@ -95,7 +95,9 @@ The `listener.OnRetrieveDeviceStatusResponse` method will be called with:
 The `connector.RetrieveDeviceStatus` method can also be used in order to replay the last device message.
 
 ```csharp
-connector.RetrieveDeviceStatus(new RetrieveDeviceStatusRequest { sendLastMessage = true });
+connector.RetrieveDeviceStatus(new RetrieveDeviceStatusRequest {
+  sendLastMessage = true
+});
 ```
 
 The `listener.OnConfirmPaymentRequest` method will be called allowing the POS application to either invoke `connector.AcceptPayment` or `connector.RejectPayment`.
