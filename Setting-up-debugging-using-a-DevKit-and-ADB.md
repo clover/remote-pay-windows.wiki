@@ -19,7 +19,7 @@ Notes to debug the device in TCP/IP using Android Debug Bridge (adb), especially
     1. On a PC, you need to verify that your Clover device is not in merchant mode:
         1. Open Device Manager. 
         1. In the list, look for a **Clover Devices** entry. If one exists, continue to the next step. If one does not exist, verify there is **Universal Serial Bus devices** entry called `Android` or one whose name starts with C (for example, C300).
-        1. Right-click **Clover _Device_ Merchant Mode** and select **Update driver*.
+        1. Right-click **Clover _Device_ Merchant Mode** and select **Update driver**.
         1. On the Update Drivers window, click **Browse my computer for driver software**.
         1. Click **Let me pick from a list of available drivers on my computer**.
         1. From the list of drivers, select **ADB Device** and click **Next**.
